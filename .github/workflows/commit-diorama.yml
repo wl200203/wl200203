@@ -1,0 +1,33 @@
+name: Contribution Island
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/commit-diorama.yml
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-island
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Render the floating island
+        uses: chunxubioinfor/commit-diorama@bb0fefef2becd020ae304a59633ab14926b5493c # v1
+        with:
+          themes: floating-island
+
+      - name: Publish the island
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: commit-diorama
+          publish_branch: diorama
