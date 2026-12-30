@@ -83,7 +83,7 @@ Here are some ideas to get you started:
 
 
 
-<p>You are my <img src="https://profile-counter.glitch.me/wl200203/count.svg" alt="Visitor Count"> visitor, Have a nice day! 😄</p>
+<p><img src="https://komarev.com/ghpvc/?username=wl200203" alt="Profile views"> Have a nice day! 😄</p>
 
 [![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)](https://www.youtube.com/watch?v=SDkAGkd4NLc)
 
