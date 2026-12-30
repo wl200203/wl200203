@@ -38,6 +38,10 @@ Here are some ideas to get you started:
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/wl200203/wl200203/output/github-contribution-grid-snake.svg">
 </picture>
 
+## My Contribution Island
+
+![A floating island shaped by my GitHub contributions over the past year](https://raw.githubusercontent.com/wl200203/wl200203/diorama/floating-island.svg)
+
 
 
 
