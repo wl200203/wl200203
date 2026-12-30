@@ -1,18 +1,6 @@
-## Hi there 👋
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&&section=header&text=Hi%20there!&fontSize=70&fontAlign=50&fontAlignY=30&desc=Hi,%20I%20am%20Xudong!&descAlign=50&descSize=20&descAlignY=60&animation=fadeIn" />
+  <img src="./images/terminal-intro.gif" width="960" alt="Terminal introduction: Stephen Wang (@wl200203) · Python, C++, PyTorch">
 </p>
-
-
-
-
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!" />
-</p>
-
-
-
 
 <!--
 **wl200203/wl200203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
